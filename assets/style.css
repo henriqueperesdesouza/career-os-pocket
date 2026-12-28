@@ -132,6 +132,41 @@ img {
   color: var(--accent);
 }
 
+.beta-stamp {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--amber-tint);
+  color: var(--amber);
+  border: 1px solid rgba(180, 83, 9, 0.25);
+}
+
+.beta-ribbon {
+  background: var(--amber-tint);
+  border-bottom: 1px solid rgba(180, 83, 9, 0.22);
+  color: #78350F;
+  font-size: 0.83rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 9px 16px;
+}
+
+.beta-ribbon strong {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(180, 83, 9, 0.14);
+  color: #92400E;
+  padding: 2px 8px;
+  border-radius: 6px;
+  margin-right: 8px;
+}
+
 .nav-links {
   display: flex;
   align-items: center;

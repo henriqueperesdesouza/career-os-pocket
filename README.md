@@ -1,4 +1,6 @@
-# Career-OS Pocket — Sistema Validado de Vagas e Currículo para o seu Muse (Grátis no Celular)
+# Career-OS Pocket `[VERSÃO BETA]` — Sistema de Vagas e Currículo para o seu Muse (Grátis no Celular)
+
+> **Status: VERSÃO BETA (Fase de Testes e Feedbacks)** — Estamos testando esta configuração com os primeiros usuários reais para recolher opiniões, ajustar detalhes e evoluir antes da divulgação para o público geral.
 
 > **Não é uma IA nova:** você utiliza o **Muse — a nova IA oficial e gratuita da Meta (a empresa dona do WhatsApp, do Instagram e do Facebook)**. Este projeto entrega um **método testado e validado**, em um único **Arquivo de Configuração Completa**, que ensina o seu próprio Muse a construir um sistema exclusivo e personalizado **dentro da sua conta pessoal** — onde **ninguém mais tem acesso**, só você no seu aplicativo e no seu **WhatsApp**.
 
