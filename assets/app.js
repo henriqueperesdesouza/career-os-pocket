@@ -29,6 +29,65 @@
     toastTimer = setTimeout(() => toastEl.classList.remove("show"), 3200);
   }
 
+  // Hero 3-photo real people carousel
+  const heroCarousel = document.getElementById("hero-carousel");
+  if (heroCarousel) {
+    const slides = Array.from(heroCarousel.querySelectorAll(".hero-slide"));
+    const dots = Array.from(heroCarousel.querySelectorAll(".hero-dot"));
+    const captionEl = document.getElementById("hero-caption");
+    const prevBtn = document.getElementById("hero-prev");
+    const nextBtn = document.getElementById("hero-next");
+    let currentSlide = 0;
+    let autoTimer = null;
+    const prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    function goToSlide(idx) {
+      currentSlide = (idx + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle("active", i === currentSlide));
+      dots.forEach((d, i) => d.classList.toggle("active", i === currentSlide));
+      if (captionEl && slides[currentSlide]) {
+        captionEl.textContent = slides[currentSlide].getAttribute("data-caption") || "";
+      }
+    }
+
+    function startAuto() {
+      if (prefersReduced || slides.length < 2) return;
+      clearInterval(autoTimer);
+      autoTimer = setInterval(() => goToSlide(currentSlide + 1), 4800);
+    }
+
+    function stopAuto() {
+      clearInterval(autoTimer);
+    }
+
+    dots.forEach((dot) => {
+      dot.addEventListener("click", () => {
+        goToSlide(Number(dot.getAttribute("data-hero-idx") || 0));
+        startAuto();
+      });
+    });
+    if (prevBtn) prevBtn.addEventListener("click", () => { goToSlide(currentSlide - 1); startAuto(); });
+    if (nextBtn) nextBtn.addEventListener("click", () => { goToSlide(currentSlide + 1); startAuto(); });
+
+    heroCarousel.addEventListener("mouseenter", stopAuto);
+    heroCarousel.addEventListener("mouseleave", startAuto);
+
+    // Touch swipe on mobile
+    let touchStartX = 0;
+    heroCarousel.addEventListener("touchstart", (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+    heroCarousel.addEventListener("touchend", (e) => {
+      const dx = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(dx) > 40) {
+        goToSlide(dx < 0 ? currentSlide + 1 : currentSlide - 1);
+        startAuto();
+      }
+    }, { passive: true });
+
+    startAuto();
+  }
+
   // Interactive 3-screen simulator
   const simData = {
     wa: {

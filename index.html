@@ -108,10 +108,26 @@
             <div class="fc-meta">Natura · Híbrido · Botão ativo confirmado</div>
           </div>
 
-          <div class="photo-stage">
-            <img src="./assets/hero-photo.jpg" alt="Pessoa segurando celular junto à janela pela manhã">
-            <div class="photo-caption-badge">
-              <span>WhatsApp · PDF + Word ATS</span>
+          <div class="photo-stage" id="hero-carousel" aria-roledescription="carousel" aria-label="Pessoas usando o sistema pelo celular">
+            <div class="hero-slide active" data-caption="Em casa · Só com o celular">
+              <img src="./assets/hero-woman.jpg" alt="Mulher brasileira em casa olhando o celular na mesa do café da manhã">
+            </div>
+            <div class="hero-slide" data-caption="No ônibus · Direto no WhatsApp">
+              <img src="./assets/hero-bus.jpg" alt="Trabalhador brasileiro no ônibus lotado usando o celular pela manhã">
+            </div>
+            <div class="hero-slide" data-caption="Sem PC · PDF + Word ATS">
+              <img src="./assets/hero-photo.jpg" alt="Jovem brasileiro em casa segurando o celular junto à janela">
+            </div>
+
+            <div class="hero-carousel-controls">
+              <button type="button" class="hero-nav-btn" id="hero-prev" aria-label="Foto anterior">‹</button>
+              <span class="hero-carousel-caption" id="hero-caption">Em casa · Só com o celular</span>
+              <div class="hero-dots" role="tablist" aria-label="Escolher foto">
+                <button type="button" class="hero-dot active" data-hero-idx="0" aria-label="Foto 1"></button>
+                <button type="button" class="hero-dot" data-hero-idx="1" aria-label="Foto 2"></button>
+                <button type="button" class="hero-dot" data-hero-idx="2" aria-label="Foto 3"></button>
+              </div>
+              <button type="button" class="hero-nav-btn" id="hero-next" aria-label="Próxima foto">›</button>
             </div>
           </div>
 
@@ -433,6 +449,23 @@
           <p class="section-desc">Funciona para qualquer área — administrativa, operacional, vendas, logística, atendimento, finanças ou tecnologia — inclusive primeiro emprego e transição.</p>
         </div>
 
+        <div class="editorial-photo-banner reveal">
+          <div class="editorial-photo-frame">
+            <img src="./assets/hands-pov.jpg" loading="lazy" alt="Mãos segurando um celular sobre mesa de madeira sob luz da manhã">
+            <span class="editorial-photo-tag">Feito para a tela do celular</span>
+          </div>
+          <div class="editorial-photo-copy">
+            <div class="section-kicker" style="margin-bottom:8px">Pensado para quem não tem PC em casa</div>
+            <h3>Do café da manhã ao intervalo do trabalho — tudo em poucos toques ou por áudio.</h3>
+            <p>Você não precisa brigar com editor de texto pequeno nem passar horas copiando e colando currículo em sites lentos. Mande um áudio contando onde trabalhou, escolha as vagas que fazem sentido e receba seus arquivos prontos no WhatsApp.</p>
+            <div class="bento-illus">
+              <span class="fc-id">100% MOBILE</span>
+              <span>Áudio ou foto aceitos</span>
+              <span style="color:var(--accent)">→ Arquivos PDF + Word na mão</span>
+            </div>
+          </div>
+        </div>
+
         <div class="bento-grid">
           <article class="bento-card bento-span-2 reveal">
             <div>
@@ -648,22 +681,28 @@
             </div>
           </div>
 
-          <div class="mission-stats">
-            <div class="stat-tile">
-              <div class="stat-num">R$ 0</div>
-              <div class="stat-lbl">Edição Pocket 100% grátis</div>
+          <div class="mission-visual-col">
+            <div class="mission-photo">
+              <img src="./assets/paper-vs-phone.jpg" loading="lazy" alt="Celular em foco nítido sobre mesa de madeira com papel amassado desfocado ao fundo">
+              <span class="editorial-photo-tag">Chega de sofrer no papel</span>
             </div>
-            <div class="stat-tile">
-              <div class="stat-num">+12</div>
-              <div class="stat-lbl">Portais de vagas no Brasil</div>
-            </div>
-            <div class="stat-tile">
-              <div class="stat-num">100%</div>
-              <div class="stat-lbl">Privado na sua conta Muse</div>
-            </div>
-            <div class="stat-tile">
-              <div class="stat-num">PDF+DOCX</div>
-              <div class="stat-lbl">Padrão ATS sem cara de IA</div>
+            <div class="mission-stats">
+              <div class="stat-tile">
+                <div class="stat-num">R$ 0</div>
+                <div class="stat-lbl">Edição Pocket 100% grátis</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-num">+12</div>
+                <div class="stat-lbl">Portais de vagas no Brasil</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-num">100%</div>
+                <div class="stat-lbl">Privado na sua conta Muse</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-num">PDF+DOCX</div>
+                <div class="stat-lbl">Padrão ATS sem cara de IA</div>
+              </div>
             </div>
           </div>
         </div>
