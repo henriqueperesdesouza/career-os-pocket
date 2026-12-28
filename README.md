@@ -4,7 +4,7 @@
 
 > **Não é uma IA nova:** você utiliza o **Muse — a nova IA oficial e gratuita da Meta (a empresa dona do WhatsApp, do Instagram e do Facebook)**. Este projeto entrega um **método testado e validado**, em um único **Arquivo de Configuração Completa**, que ensina o seu próprio Muse a construir um sistema exclusivo e personalizado **dentro da sua conta pessoal** — onde **ninguém mais tem acesso**, só você no seu aplicativo e no seu **WhatsApp**.
 
-- **Página Oficial (receba gratuitamente no seu e-mail):** **[henriqueperesdesouza.github.io/career-os-pocket](https://henriqueperesdesouza.github.io/career-os-pocket/)**
+- **Página Oficial (teste a Versão Beta gratuitamente):** **[henriqueperesdesouza.github.io/career-os-pocket](https://henriqueperesdesouza.github.io/career-os-pocket/)**
 
 ---
 
@@ -43,7 +43,7 @@ Este projeto foi desenhado com preocupações reais de engenharia de produção 
 - **Princípio do Menor Privilégio nos Conectores:** caso o usuário opte por conectar o Gmail, o sistema trava o uso em **modo somente-leitura** (proibido responder, arquivar ou excluir mensagens) e nunca envia candidaturas automaticamente sem ação humana.
 - **Filtro LGPD Automático na Geração de Currículos:** mesmo quando o usuário envia foto de um currículo antigo de papel contendo dados sensíveis, o motor remove automaticamente **CPF, RG, endereço com rua/CEP, idade e estado civil** dos documentos gerados.
 - **Proteção Anti-Golpe de Vagas:** heurística ativa que identifica e bloqueia anúncios fraudulentos comuns no Brasil (cobrança de PIX, taxa de exame admissional, crachá ou "curso obrigatório").
-- **Entrega Verificada com Proteção Anti-Flood (Serverless):** o frontend estático no GitHub Pages não expõe e-mails pessoais nem o pacote bruto no código público e aplica cabeçalhos de segurança (**Content-Security-Policy** e **Referrer-Policy**). A validação de entrada (DDDs oficiais da Anatel, formato de e-mail, *honeypot* anti-bot, tempo mínimo humano, *rate limiting* em memória, deduplicação, proteção contra *Formula Injection* em planilhas e entrega verificada por e-mail) é executada no lado do servidor.
+- **Proteção no Frontend e Arquitetura Pronta para Escala:** o frontend estático no GitHub Pages não expõe e-mails pessoais no código público e aplica cabeçalhos de segurança (**Content-Security-Policy** e **Referrer-Policy**), *honeypot* anti-bot, tempo mínimo humano, validação dos 67 DDDs oficiais da Anatel e aceite obrigatório do termo de responsabilidade antes de liberar o download (com suporte embutido para plugar backend serverless de validação e rate limiting em escala).
 - **Portabilidade de Dados (`export_bundle.json` v1.0):** comando `Exportar meus dados` embutido para backup completo e migração sem *vendor lock-in* para sistemas futuros de mentoria e planejamento de carreira.
 
 ---
@@ -51,8 +51,8 @@ Este projeto foi desenhado com preocupações reais de engenharia de produção 
 ## Como instalar pelo celular (em 3 minutos)
 
 1. **Baixe o aplicativo do Muse no celular (grátis):** instale o **Muse** — a nova IA oficial da **Meta (dona do WhatsApp, Instagram e Facebook)** — e entre na sua conta gratuita.
-2. **Receba sua Configuração Completa no e-mail:** acesse **[henriqueperesdesouza.github.io/career-os-pocket](https://henriqueperesdesouza.github.io/career-os-pocket/)**, preencha seu cadastro rápido, aceite o termo de uso e receba o arquivo em anexo no seu e-mail na hora.
-3. **Anexe no `+` do Muse:** salve o anexo no celular, abra uma conversa no Muse, toque em **`+` (anexar)** e envie o arquivo. Ele configura o sistema sozinho, faz 3 perguntas simples (aceita áudio ou foto!), deixa você escolher a **cor do painel** e conecta ao seu **WhatsApp**.
+2. **Baixe sua Configuração Completa:** acesse **[henriqueperesdesouza.github.io/career-os-pocket](https://henriqueperesdesouza.github.io/career-os-pocket/)**, preencha seu cadastro rápido, aceite o termo de uso e baixe o arquivo de configuração na hora no celular.
+3. **Anexe no `+` do Muse:** abra uma conversa no Muse, toque em **`+` (anexar)** e envie o arquivo baixado. Ele configura o sistema sozinho, faz 3 perguntas simples (aceita áudio ou foto!), deixa você escolher a **cor do painel** e conecta ao seu **WhatsApp**.
 
 ### Onde encontrar seu Painel de Vagas dentro do Muse (e criar atalho rápido)
 - **Dentro do app do Muse:** abra o menu **Biblioteca** — seu Painel de Vagas fica salvo lá permanentemente na sua conta.

@@ -1,9 +1,11 @@
 (() => {
-  // URL opaca do Web App do Google Apps Script (sem expor nenhum e-mail pessoal no codigo publico).
-  // Apos implantar private_backend/Code.gs na sua Planilha Google, cole a URL https://script.google.com/macros/s/.../exec abaixo:
+  // Opcional para o futuro: cole aqui a URL do Google Apps Script Web App quando quiser ativar
+  // a gravacao em Planilha Google + envio verificado por e-mail (enquanto vazio, libera o download direto).
   const LEAD_BACKEND_URL = "";
+  const CONFIG_ASSET_URL = "./assets/config-v23.dat";
+  const DOWNLOAD_FILENAME = "Configuracao_Career_OS_Pocket_Muse.txt";
 
-  const COOLDOWN_MS = 30000;
+  const COOLDOWN_MS = 10000;
   const VALID_BR_DDDS = new Set([
     "11","12","13","14","15","16","17","18","19",
     "21","22","24","27","28",
@@ -160,7 +162,7 @@
     });
   });
 
-  // --- Hardened Lead Gate (Mode B: Verified Email Delivery + Anti-Flood) ---
+  // --- Mandatory Beta Form + Terms Gate (Immediate Direct Download) ---
   const modal = document.getElementById("gate-modal");
   const closeBtn = document.getElementById("gate-close");
   const form = document.getElementById("lead-gate-form");
@@ -173,7 +175,11 @@
   const errorBox = document.getElementById("lead-error");
   const successBox = document.getElementById("lead-success");
   const submitBtn = document.getElementById("lead-submit-btn");
+  const unlockedBox = document.getElementById("unlocked-box");
+  const unlockedDownloadBtn = document.getElementById("unlocked-download-btn");
+  const unlockedCopyBtn = document.getElementById("unlocked-copy-btn");
 
+  let pendingIntent = "download";
   let modalOpenedAt = 0;
   let lastSubmitAt = 0;
 
@@ -224,9 +230,16 @@
     }
   }
 
-  function openGate() {
+  function openGate(intent) {
+    pendingIntent = intent || "download";
     clearFeedback();
     modalOpenedAt = Date.now();
+    if (submitBtn) {
+      submitBtn.textContent =
+        pendingIntent === "copy"
+          ? "Aceitar e Copiar Configuração Agora"
+          : "Aceitar e Baixar Configuração Agora";
+    }
     if (modal) {
       modal.classList.add("open");
       setTimeout(() => nameInput && nameInput.focus(), 80);
@@ -238,7 +251,7 @@
   }
 
   document.querySelectorAll("[data-open-gate]").forEach((btn) => {
-    btn.addEventListener("click", openGate);
+    btn.addEventListener("click", () => openGate(btn.getAttribute("data-open-gate")));
   });
 
   if (closeBtn) closeBtn.addEventListener("click", closeGate);
@@ -251,12 +264,39 @@
     if (e.key === "Escape") closeGate();
   });
 
+  async function fetchConfigContent() {
+    const res = await fetch(CONFIG_ASSET_URL, { cache: "no-cache" });
+    if (!res.ok) throw new Error("Falha ao carregar configuração");
+    return await res.text();
+  }
+
+  async function triggerConfigDownload() {
+    const content = await fetchConfigContent();
+    const blob = new Blob([content], { type: "application/octet-stream" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = DOWNLOAD_FILENAME;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 4000);
+  }
+
+  async function copyConfigToClipboard() {
+    const content = await fetchConfigContent();
+    await navigator.clipboard.writeText(content);
+  }
+
   function validateLead() {
     const name = (nameInput?.value || "").trim();
     const phoneDigits = (phoneInput?.value || "").replace(/\D/g, "");
     const email = (emailInput?.value || "").trim().toLowerCase();
     const termsOk = Boolean(termsInput?.checked);
 
+    if (hpInput && hpInput.value.trim() !== "") {
+      return null; // Bot honeypot
+    }
     if (name.length < 3 || !name.includes(" ")) {
       showError("Por favor, informe seu nome e sobrenome.");
       nameInput?.focus();
@@ -268,7 +308,7 @@
       return null;
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
-      showError("Informe um e-mail real e válido — é lá que você receberá o arquivo.");
+      showError("Informe um endereço de e-mail válido.");
       emailInput?.focus();
       return null;
     }
@@ -279,13 +319,13 @@
     }
 
     const elapsedMs = Date.now() - modalOpenedAt;
-    if (elapsedMs < 2500) {
+    if (elapsedMs < 2000) {
       showError("Aguarde um instante, confira seus dados e clique novamente.");
       return null;
     }
 
     if (Date.now() - lastSubmitAt < COOLDOWN_MS) {
-      showError("Aguarde alguns segundos antes de enviar outra solicitação.");
+      showError("Aguarde alguns segundos antes de solicitar novamente.");
       return null;
     }
 
@@ -295,7 +335,7 @@
       email,
       termsAccepted: true,
       interesseMentoria: Boolean(mentorInput?.checked),
-      website: (hpInput?.value || "").trim(),
+      website: "",
       elapsedMs,
     };
   }
@@ -307,38 +347,59 @@
       const payload = validateLead();
       if (!payload) return;
 
-      if (!LEAD_BACKEND_URL) {
-        showError("O servidor de envio automático por e-mail está sendo ativado agora. Tente novamente em alguns minutos.");
-        return;
-      }
-
       const originalText = submitBtn.textContent;
       submitBtn.disabled = true;
-      submitBtn.textContent = "Enviando para o seu e-mail...";
+      submitBtn.textContent = "Liberando arquivo...";
 
       try {
-        // text/plain;charset=utf-8 evita CORS preflight (OPTIONS) no Google Apps Script
-        const res = await fetch(LEAD_BACKEND_URL, {
-          method: "POST",
-          headers: { "Content-Type": "text/plain;charset=utf-8" },
-          body: JSON.stringify(payload),
-        });
-        const data = await res.json();
-        if (!data || !data.ok) {
-          showError((data && data.message) || "Não foi possível enviar agora. Verifique os dados e tente novamente.");
-          return;
+        // Se futuramente um backend serverless estiver configurado, registra silenciosamente
+        if (LEAD_BACKEND_URL) {
+          fetch(LEAD_BACKEND_URL, {
+            method: "POST",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(payload),
+          }).catch(() => null);
         }
+
+        if (pendingIntent === "copy") {
+          await copyConfigToClipboard();
+          showSuccess("Configuração copiada! Agora abra o aplicativo do Muse no celular e cole ou anexe na conversa.");
+          showToast("Configuração copiada!");
+        } else {
+          await triggerConfigDownload();
+          showSuccess("Download liberado! Agora abra o aplicativo do Muse, toque em '+' (anexar) e envie o arquivo baixado.");
+          showToast("Download iniciado!");
+        }
+
         lastSubmitAt = Date.now();
-        showSuccess(
-          data.message ||
-            `Configuração enviada para ${payload.email}! Confira sua caixa de entrada (ou aba Promoções/Spam), salve o anexo no celular e envie no '+' dentro do Muse.`
-        );
-        showToast("Configuração enviada para o seu e-mail!");
+        if (unlockedBox) unlockedBox.classList.add("visible");
       } catch {
-        showError("Falha de conexão ao enviar. Confira sua internet e tente novamente.");
+        showError("Não foi possível liberar o arquivo agora. Tente novamente em instantes.");
       } finally {
         submitBtn.disabled = false;
         submitBtn.textContent = originalText;
+      }
+    });
+  }
+
+  if (unlockedDownloadBtn) {
+    unlockedDownloadBtn.addEventListener("click", async () => {
+      try {
+        await triggerConfigDownload();
+        showToast("Download iniciado novamente!");
+      } catch {
+        showToast("Não foi possível iniciar o download.");
+      }
+    });
+  }
+
+  if (unlockedCopyBtn) {
+    unlockedCopyBtn.addEventListener("click", async () => {
+      try {
+        await copyConfigToClipboard();
+        showToast("Configuração copiada para a área de transferência!");
+      } catch {
+        showToast("Não foi possível copiar neste navegador.");
       }
     });
   }
