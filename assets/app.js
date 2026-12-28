@@ -33,7 +33,7 @@
   const heroCarousel = document.getElementById("hero-carousel");
   if (heroCarousel) {
     const slides = Array.from(heroCarousel.querySelectorAll(".hero-slide"));
-    const dots = Array.from(heroCarousel.querySelectorAll(".hero-dot"));
+    const dots = Array.from(document.querySelectorAll(".hero-dot"));
     const captionEl = document.getElementById("hero-caption");
     const prevBtn = document.getElementById("hero-prev");
     const nextBtn = document.getElementById("hero-next");
