@@ -1,85 +1,134 @@
-# Career-OS Pocket `[VERSÃO BETA]` — Sistema de Vagas e Currículo para o seu Muse (Grátis no Celular)
+# Career-OS Pocket `v2.4.0-beta`
 
-> **Status: VERSÃO BETA (Fase de Testes e Feedbacks)** — Estamos testando esta configuração com os primeiros usuários reais para recolher opiniões, ajustar detalhes e evoluir antes da divulgação para o público geral.
+> **Sistema pessoal de busca de vagas, triagem e adaptação de currículos rodando dentro do Muse (Meta AI) + WhatsApp — gratuito, direto pelo celular e sem precisar de computador.**
 
-> **Não é uma IA nova:** você utiliza o **Muse — a nova IA oficial e gratuita da Meta (a empresa dona do WhatsApp, do Instagram e do Facebook)**. Este projeto entrega um **método testado e validado**, em um único **Arquivo de Configuração Completa**, que ensina o seu próprio Muse a construir um sistema exclusivo e personalizado **dentro da sua conta pessoal** — onde **ninguém mais tem acesso**, só você no seu aplicativo e no seu **WhatsApp**.
+[![Status](https://img.shields.io/badge/status-Beta%20Aberto-0f766e?style=flat-square)](#status-dos-recursos)
+[![Versão](https://img.shields.io/badge/versão-2.4.0--beta-1e293b?style=flat-square)](./CHANGELOG.md)
+[![Licença](https://img.shields.io/badge/licença-MIT-475569?style=flat-square)](./LICENSE)
+[![Site Oficial](https://img.shields.io/badge/landing%20page-GitHub%20Pages-0f766e?style=flat-square)](https://henriqueperesdesouza.github.io/career-os-pocket/)
 
-- **Página Oficial (teste a Versão Beta gratuitamente):** **[henriqueperesdesouza.github.io/career-os-pocket](https://henriqueperesdesouza.github.io/career-os-pocket/)**
-
----
-
-## O que é exatamente este projeto (e por que tudo fica 100% privado na sua conta)?
-
-Quem está procurando emprego apenas com o celular enfrenta duas barreiras:
-1. As empresas usam sistemas automáticos de triagem (**ATS**, como Gupy, Workday e Sólides) que interpretam mal currículos fora do padrão antes mesmo de um recrutador humano ler;
-2. Mesmo com IAs gratuitas disponíveis hoje, quem não tem computador ou não domina engenharia de prompts não consegue estruturar banco de dados, criar painel de gestão nem configurar regras rigorosas de ATS do zero.
-
-O **Career-OS Pocket** funciona como uma **receita validada para o seu Muse**:
-- **Por que o Muse?** É o aplicativo oficial e gratuito da **Meta (dona do WhatsApp, Instagram e Facebook)**: roda no celular, tem **integração nativa com o WhatsApp**, permite agendar buscas diárias e hospeda um **Painel Visual interativo com banco de dados próprio**.
-- **100% Seu e Privado:** o pacote não cria conta externa nem armazena o seu currículo em terceiros. Ele apenas **ensina o seu próprio Muse** a fazer 3 perguntas simples e construir toda a estrutura **exclusivamente dentro da sua conta**.
+**Acesse a página de apresentação e download direto:**  
+https://henriqueperesdesouza.github.io/career-os-pocket/
 
 ---
 
-## Por que um Painel com Banco de Dados — e não só conversar num chat comum de IA?
+## O que é este projeto?
 
-Conversar solto em um chat de IA funciona por dois dias; na segunda semana a conversa fica gigante e **a IA começa a esquecer suas regras, misturar vagas e inventar dados**.
+O **Career-OS Pocket** **não é um novo aplicativo de IA nem um SaaS hospedado por terceiros**. É um **pacote estruturado de engenharia de instruções e regras de negócio** que você entrega ao **Muse** (o assistente de IA da Meta, mesma empresa do WhatsApp, Instagram e Facebook).
 
-Nosso pacote ativa no seu Muse o **Protocolo Disco-Primeiro** (banco SQLite + arquivos estruturados lidos antes de cada ação):
+Ao receber o **Arquivo de Configuração**, o Muse conduz uma entrevista inicial passo a passo, estrutura uma base persistente de dados no ambiente da sua própria conta, constrói um painel visual de acompanhamento de candidaturas na aba **Biblioteca** e integra a rotina diária ao seu **WhatsApp**.
 
-| Apenas conversando num chat de IA | Com o Painel + Banco de Dados do Career-OS Pocket |
-| :--- | :--- |
-| A IA esquece suas preferências conforme o chat cresce e repete vagas descartadas. | **Aprendizado contínuo persistente:** cada feedback (`Descartar 3 porque...`) ou comando `Preferência: ...` grava sua regra direto no banco para nunca esquecer. |
-| Sem registro fixo, a IA mistura vagas e inventa porcentagens falsas no currículo. | **Fonte única da verdade + Engenharia ATS 2026:** usa apenas fatos reais do perfil, datas padronizadas (`MM/AAAA`) e filtro LGPD (sem expor CPF/RG). |
-| Links, PDFs e currículos somem no meio de dezenas de mensagens antigas. | **Rastreabilidade completa:** cada vaga recebe um `#ID` fixo com PDF, Word, mensagem ao recrutador e dossiê de entrevista anexados ao card certo. |
-| Você não tem noção de quantas vagas viu, aplicou ou perdeu o prazo. | **Gestão e métricas na Biblioteca do Muse:** acompanhe seu funil (`Novas`, `Salvas`, `Aprovadas`, `CV Pronto`, `Aplicadas`, `Entrevista`, `Expiradas`) na cor que você escolher. |
+- **Em uso real há semanas** no dia a dia de busca de vagas, agora aberto em **versão Beta** para testes públicos.
+- **100% gratuito e independente:** pensado para quem busca emprego pelo celular, sem computador e sem assinatura paga de IA.
+- **Sem servidor intermediário:** o Career-OS Pocket não recebe, armazena nem acessa seus currículos, conversas ou histórico de candidaturas. Os dados ficam organizados dentro da sua própria conta Muse, sujeitos às políticas e permissões da plataforma utilizada e dos serviços que você decidir conectar.
 
 ---
 
-## Arquitetura de Segurança, Privacidade & Engenharia (Defense-in-Depth)
+## Por que não apenas conversar com uma IA no chat?
 
-Este projeto foi desenhado com preocupações reais de engenharia de produção e segurança para usuários vulneráveis em busca de recolocação:
+Usar um chat comum para procurar emprego gera três problemas clássicos:
+1. **Perda de contexto:** após algumas mensagens, a IA esquece salários, restrições de distância ou vagas já descartadas.
+2. **Sem rastreabilidade:** você perde o controle do que já aplicou, do que salvou e dos prazos de resposta.
+3. **Inconsistência na qualidade:** sem regras explícitas, a IA tende a inventar experiências ou sugerir vagas desalinhadas.
 
-- **Isolamento contra *Indirect Prompt Injection*:** todo texto lido de páginas externas de vagas, sites de terceiros ou e-mails é tratado estritamente como *dado não confiável* (nunca como comando executável), impedindo que anúncios maliciosos sequestrem o comportamento do assistente.
-- **Princípio do Menor Privilégio nos Conectores:** caso o usuário opte por conectar o Gmail, o sistema trava o uso em **modo somente-leitura** (proibido responder, arquivar ou excluir mensagens) e nunca envia candidaturas automaticamente sem ação humana.
-- **Filtro LGPD Automático na Geração de Currículos:** mesmo quando o usuário envia foto de um currículo antigo de papel contendo dados sensíveis, o motor remove automaticamente **CPF, RG, endereço com rua/CEP, idade e estado civil** dos documentos gerados.
-- **Proteção Anti-Golpe de Vagas:** heurística ativa que identifica e bloqueia anúncios fraudulentos comuns no Brasil (cobrança de PIX, taxa de exame admissional, crachá ou "curso obrigatório").
-- **Proteção no Frontend e Arquitetura Pronta para Escala:** o frontend estático no GitHub Pages não expõe e-mails pessoais no código público e aplica cabeçalhos de segurança (**Content-Security-Policy** e **Referrer-Policy**), *honeypot* anti-bot, tempo mínimo humano, validação dos 67 DDDs oficiais da Anatel e aceite obrigatório do termo de responsabilidade antes de liberar o download (com suporte embutido para plugar backend serverless de validação e rate limiting em escala).
-- **Portabilidade de Dados (`export_bundle.json` v1.0):** comando `Exportar meus dados` embutido para backup completo e migração sem *vendor lock-in* para sistemas futuros de mentoria e planejamento de carreira.
+O Career-OS Pocket resolve isso orientando o Muse a operar como um **sistema com estado**: banco persistente, protocolo *Disco-Primeiro* com confirmação de leitura, deduplicação por cidade, score explicável e política explícita de falhas (*falha nunca é apresentada como sucesso*).
 
 ---
 
-## Como instalar pelo celular (em 3 minutos)
+## Processo de Concepção e Desenvolvimento
 
-1. **Baixe o aplicativo do Muse no celular (grátis):** instale o **Muse** — a nova IA oficial da **Meta (dona do WhatsApp, Instagram e Facebook)** — e entre na sua conta gratuita.
-2. **Baixe sua Configuração Completa:** acesse **[henriqueperesdesouza.github.io/career-os-pocket](https://henriqueperesdesouza.github.io/career-os-pocket/)**, preencha seu cadastro rápido, aceite o termo de uso e baixe o arquivo de configuração na hora no celular.
-3. **Anexe no `+` do Muse:** abra uma conversa no Muse, toque em **`+` (anexar)** e envie o arquivo baixado. Ele configura o sistema sozinho, faz 3 perguntas simples (aceita áudio ou foto!), deixa você escolher a **cor do painel** e conecta ao seu **WhatsApp**.
+Este repositório também funciona como **estudo de caso de produto e engenharia de agentes de IA** (ver [docs/CASE_STUDY.md](./docs/CASE_STUDY.md)):
 
-### Onde encontrar seu Painel de Vagas dentro do Muse (e criar atalho rápido)
-- **Dentro do app do Muse:** abra o menu **Biblioteca** — seu Painel de Vagas fica salvo lá permanentemente na sua conta.
-- **Pelo WhatsApp ou chat:** envie `Abrir painel` a qualquer momento para receber o acesso direto.
-- **Ícone na tela inicial do celular:** se acessar pelo navegador mobile (Chrome/Safari), toque no menu do navegador (`⋮` ou *Compartilhar*) e em **Adicionar à tela inicial**.
-
----
-
-## Comandos Rápidos do Dia a Dia
-
-| Comando no WhatsApp / Chat | O que acontece |
-| :--- | :--- |
-| `Aprovar 12` | Marca a vaga `#12` como aprovada e oferece gerar o currículo |
-| `CV 12` | Aprova e gera na hora o currículo em **PDF** e **Word (`.docx`)** no padrão ATS |
-| `Reenviar CV 12` | Reenvia imediatamente o PDF e o Word já salvos da vaga `#12` |
-| `Descartar 14 porque...` | Descarta a vaga e grava o motivo para refinar as próximas buscas |
-| `Preferência: ...` | Interpreta e grava uma nova regra permanente em disco para a IA nunca esquecer |
-| `Minhas preferências` | Mostra todas as preferências ativas e os padrões aprendidos com você |
-| `Abrir painel` | Envia o acesso direto ao seu Painel de Vagas na Biblioteca do Muse |
-| `Entrevista 12` | Pesquisa sobre a empresa e cria seu dossiê completo para a entrevista |
-| `Exportar meus dados` | Gera pacote portátil completo (`.zip`) com seu histórico, banco e currículos |
-| `Pausar lembretes` / `Pausar buscas` | Pausa avisos ou buscas automáticas (mande qualquer mensagem para retomar) |
+1. **Identificação do problema:** criar uma versão acessível de um sistema completo de gestão de carreira (originalmente rodando em servidor local com Python, SQLite, Telegram e LLM) para pessoas que têm apenas um celular.
+2. **Levantamento de requisitos e validação da plataforma:** mapeamento real dos recursos do Muse (persistência em disco, SQLite, painel interativo na Biblioteca, geração de PDF/DOCX, agendamentos e WhatsApp nativo).
+3. **Arquitetura de estado e regras de negócio:** definição do schema de dados, protocolo *Disco-Primeiro*, tabela de precedência de comandos, critérios de aderência explicáveis e política de tratamento de falhas.
+4. **Engenharia de instruções e defesa em profundidade:** escrita modular da configuração com isolamento contra *Indirect Prompt Injection*, filtro antigolpes, limpeza de dados sensíveis (LGPD) e leitura restrita de e-mails.
+5. **Testes em uso real e auditoria iterativa:** semanas de uso prático no dia a dia seguidas de revisões críticas independentes que originaram a versão `v2.4.0-beta` (diagnóstico automático, política de falhas, permissividade para zero vagas e documentação técnica).
 
 ---
 
-## Termo de Isenção de Responsabilidade
+## Fluxo do Sistema
 
-Este é um projeto independente, gratuito e educacional, sem vínculo oficial com a Meta Platforms, Inc., Gupy ou qualquer empresa anunciante de vagas. Sistemas de Inteligência Artificial podem cometer erros, apresentar instabilidades, interpretar páginas de terceiros de modo impreciso ou gerar sugestões inadequadas. O autor do projeto **não possui qualquer responsabilidade** sobre vagas listadas, links externos, decisões em processos seletivos ou eventuais falhas e dicas incorretas geradas pelo Muse, sendo responsabilidade exclusiva do usuário revisar currículos, links e informações antes de qualquer candidatura.
+```mermaid
+flowchart TD
+    A["Usuário baixa o Arquivo de Configuração"] --> B["Anexa no Muse (Meta AI)"]
+    B --> C["Muse inicializa estrutura + Banco + Painel"]
+    C --> D["Diagnóstico Inicial do Sistema"]
+    D --> E["Entrevista Guiada (Perfil, Preferências, Horário, Paleta)"]
+    E --> F["Persistência Disco-Primeiro + Confirmação de Leitura"]
+    F --> G["Busca Agendada / Sob Demanda em Portais Públicos"]
+    G --> H{"Verificação de Vagas + Anti-Golpe + Score Explicável"}
+    H -->|Aprovada / Comando CV| I["Geração de Currículo PDF & DOCX compatível com ATS"]
+    H -->|Descartada / Feedback| J["Atualização de Preferências no Disco"]
+    I --> K["Painel Interativo na Biblioteca + Notificações no WhatsApp"]
+    K --> J
+```
 
-Distribuído sob licença aberta [MIT](./LICENSE).
+---
+
+## Status dos Recursos (`v2.4.0-beta`)
+
+Para total transparência durante o Beta, os recursos são classificados conforme o nível real de validação:
+
+| Recurso | Classificação | Observações |
+| --- | --- | --- |
+| Entrevista guiada e perfil persistente | **Testado no uso real** | Executado e validado no ambiente Muse com atualização contínua. |
+| Painel interativo de funil na Biblioteca | **Testado no uso real** | Com paleta personalizável, filtros, status de busca e histórico. |
+| Busca em portais públicos de vagas | **Testado no uso real** | Sujeita à disponibilidade de cada portal; zero vagas é permitido quando nada atende ao filtro. |
+| Geração de currículo em PDF e DOCX compatível com ATS | **Testado no uso real** | Focado em escrita natural baseada em fatos reais (sem garantia de aprovação em ATS específicos). |
+| Integração e comandos via WhatsApp | **Testado no uso real** | Comandos curtos (`Aprovar`, `CV`, `Salvar`, `Apliquei`, `Descartar`, `Diagnóstico do sistema`). |
+| Política de falhas e diagnóstico automático | **Disponível no fluxo** | Introduzido na `v2.4.0-beta` para evitar erros silenciosos e confirmar persistência. |
+| Monitoramento somente-leitura de Gmail | **Disponível no fluxo** | Opcional; exige autorização explícita da conta Google pelo usuário. |
+| Exportação completa (`export_bundle.json`) | **Em validação Beta** | Schema v1.0 definido para portabilidade dos dados do usuário. |
+| Agendamento diário em plano gratuito | **Em validação Beta** | Sujeito aos limites semanais de uso e cotas da plataforma Muse. |
+
+---
+
+## Instalação Rápida (3 Passos no Celular)
+
+1. **Instale o aplicativo Muse (Meta AI)** no seu celular (Android ou iOS) e entre com sua conta.
+2. **Baixe o Arquivo de Configuração** gratuitamente na [página oficial do projeto](https://henriqueperesdesouza.github.io/career-os-pocket/) (download direto em 1 clique, sem cadastro).
+3. **Anexe o arquivo na conversa do Muse** pelo botão `+` e envie:
+   > `Leia este arquivo de configuração por completo, execute o diagnóstico inicial e inicie a instalação do meu Career-OS Pocket.`
+
+Guia ilustrado completo, como fixar atalho da Biblioteca e solução de problemas frequentes em **[docs/INSTALLATION.md](./docs/INSTALLATION.md)**.
+
+---
+
+## Estrutura do Repositório
+
+```text
+career-os-pocket/
+├── index.html                  # Landing page pública (HTML semântico + CSP restrita)
+├── assets/
+│   ├── style.css               # Design system editorial responsivo
+│   ├── app.js                  # Download direto, cópia com fallback iOS e simulador ilustrativo
+│   ├── config-v24.dat          # Pacote de configuração distribuído (v2.4.0-beta)
+│   └── *.jpg / *.svg           # Identidade visual e fotografias da landing page
+├── docs/
+│   ├── ARCHITECTURE.md         # Modelo de dados, Disco-Primeiro, Precedência e Política de Falhas
+│   ├── INSTALLATION.md         # Guia passo a passo no celular + Troubleshooting
+│   ├── SECURITY.md             # Defesa em profundidade, LGPD, Anti-Golpe e limites da plataforma
+│   └── CASE_STUDY.md           # Estudo de caso de produto e decisões de engenharia
+├── .github/workflows/pages.yml # Deploy automatizado no GitHub Pages (apenas assets públicos)
+├── CHANGELOG.md                # Histórico formal de versões
+├── LICENSE                     # Licença MIT
+└── README.md                   # Este documento
+```
+
+> **Nota de publicação:** o workflow do GitHub Actions publica exclusivamente `index.html`, `.nojekyll` e `assets/` no GitHub Pages. A pasta `docs/` e o `CHANGELOG.md` ficam organizados no repositório como documentação técnica e portfólio.
+
+---
+
+## Aviso Legal e Independência
+
+O **Career-OS Pocket** é um projeto independente, gratuito e comunitário, em versão **Beta**. **Não é um produto oficial da Meta**, nem é desenvolvido, mantido ou endossado pela Meta Platforms, Inc.
+
+- A configuração orienta recursos de plataformas de terceiros (como o Muse, WhatsApp e, opcionalmente, Google), cujas condições de disponibilidade, privacidade, cotas e funcionamento são definidas exclusivamente por seus respectivos fornecedores.
+- Conteúdos, buscas e documentos gerados por inteligência artificial podem conter imprecisões, vagas desatualizadas ou interpretações parciais. **Confira sempre os dados da vaga, os requisitos e o conteúdo final do currículo antes de se candidatar.**
+
+---
+
+## Licença
+
+Distribuído sob a licença **MIT**. Consulte [LICENSE](./LICENSE) para mais detalhes.

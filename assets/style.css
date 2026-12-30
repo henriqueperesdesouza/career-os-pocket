@@ -41,6 +41,8 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -50,7 +52,8 @@ body {
   font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 /* Subtle paper grain atmosphere */
@@ -1359,6 +1362,93 @@ img {
   grid-column: span 2;
 }
 
+.bento-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.status-pill {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.status-pill.tested {
+  background: var(--accent-tint);
+  color: var(--accent);
+}
+
+.status-pill.available {
+  background: var(--bg-alt);
+  color: var(--ink-soft);
+}
+
+.status-pill.experimental {
+  background: var(--amber-tint);
+  color: var(--amber);
+}
+
+.demo-disclaimer {
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: rgba(246, 245, 241, 0.56);
+  margin-top: 26px;
+}
+
+.install-disclaimer {
+  margin-top: 16px;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  text-align: center;
+  max-width: 780px;
+  margin-inline: auto;
+  line-height: 1.55;
+}
+
+.troubleshoot-box {
+  margin-top: 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 24px 28px;
+}
+
+.troubleshoot-box h4 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+
+.troubleshoot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.trouble-item {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 16px;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+
+.trouble-item strong {
+  display: block;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+
 .bento-icon {
   width: 46px;
   height: 46px;
@@ -1971,7 +2061,8 @@ img {
   .formula-grid,
   .library-tip,
   .roadmap-grid,
-  .editorial-photo-banner {
+  .editorial-photo-banner,
+  .troubleshoot-grid {
     grid-template-columns: 1fr;
     gap: 36px;
   }
@@ -2019,6 +2110,90 @@ img {
     flex: 1;
     padding: 12px 14px;
     font-size: 0.88rem;
+  }
+  .hero-grid > *,
+  .sim-stage > *,
+  .mission-banner > *,
+  .compare-grid > *,
+  .bento-grid > *,
+  .steps-grid > *,
+  .roadmap-grid > *,
+  .editorial-photo-banner > *,
+  .troubleshoot-grid > * {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .container {
+    width: calc(100% - 28px);
+  }
+  .beta-ribbon {
+    font-size: 0.76rem;
+    padding: 8px 12px;
+    line-height: 1.4;
+  }
+  .nav-inner {
+    height: 62px;
+    gap: 8px;
+  }
+  .brand {
+    gap: 6px;
+    font-size: 0.94rem;
+  }
+  .brand img {
+    width: 30px;
+    height: 30px;
+  }
+  .brand-tag {
+    display: none;
+  }
+  .nav-actions .btn-sm {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+  .eyebrow {
+    font-size: 0.66rem;
+    padding: 6px 11px;
+    line-height: 1.35;
+    max-width: 100%;
+  }
+  .hero h1 {
+    font-size: 2.05rem;
+  }
+  .hero-ctas .btn {
+    width: 100%;
+  }
+  .hero-visual {
+    padding: 8px 0;
+  }
+  .float-card {
+    position: static;
+    max-width: 100%;
+    margin: 10px 0;
+    animation: none;
+  }
+  .compare-card,
+  .bento-card,
+  .mission-banner,
+  .roadmap-card,
+  .library-tip,
+  .troubleshoot-box,
+  .editorial-photo-banner {
+    padding: 22px 18px;
+  }
+  .db-pillars {
+    grid-template-columns: 1fr;
+  }
+  .mobile-sticky-cta {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+  .mobile-sticky-cta .btn {
+    padding: 11px 10px;
+    font-size: 0.82rem;
+    white-space: nowrap;
   }
 }
 
