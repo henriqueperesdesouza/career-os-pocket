@@ -75,33 +75,33 @@
   // Interactive 3-screen simulator
   const simData = {
     wa: {
-      heading: "Uma mensagem limpa por dia útil, no horário que você escolher.",
+      heading: "Uma mensagem limpa por dia, no horário que você escolher.",
       paragraph:
-        'Nos dias úteis, o assistente busca até 5 vagas com inscrição confirmada como aberta (e se não houver nenhuma boa no dia, avisa com honestidade). Gostou da #12? Basta responder "CV 12" para gerar o PDF e o Word.',
+        'Nos dias úteis, o assistente pesquisa vagas abertas no seu perfil e envia cada uma com um número fixo. Gostou da #12? Responda "CV 12" para receber o PDF e o Word.',
       bullets: [
-        'Cada vaga recebe um número fixo (<strong>#12</strong>) para comandos rápidos como <strong>CV 12</strong> ou <strong>Apliquei 12</strong>',
-        'Ensine regras novas a qualquer momento com <strong>"Preferência: ..."</strong>',
-        'Precisa do documento depois? Mande <strong>"Reenviar CV 12"</strong>',
+        'Comandos curtos como <strong>CV 12</strong>, <strong>Salvar 13</strong> e <strong>Apliquei 12</strong>',
+        'Se não houver vaga boa no dia, ele avisa em vez de inventar',
+        'Precisa do arquivo depois? Mande <strong>Reenviar CV 12</strong>',
       ],
     },
     panel: {
-      heading: "Salvo na Biblioteca do seu Muse, na sua cor favorita.",
+      heading: "Seu funil visual na Biblioteca do Muse, na cor que você escolher.",
       paragraph:
-        "Além do WhatsApp, a configuração orienta o Muse a montar um painel na sua conta (acessível em Biblioteca no app ou mandando 'Abrir painel'), mostrando data da última atualização e status real da busca.",
+        "Acompanhe vagas novas, salvas, currículos prontos e entrevistas em um só lugar, com data da última atualização e status real da busca.",
       bullets: [
-        "Organizado no ambiente da sua própria conta pessoal do Muse",
+        "Organizado na sua própria conta do Muse (menu Biblioteca)",
         "Baixe PDF e Word em CV Pronto e marque 'Já me apliquei' com 1 toque",
-        "Acompanhe métricas de avanço e regras aprendidas com seus feedbacks",
+        "Guarda os motivos dos seus descartes para melhorar as próximas vagas",
       ],
     },
     cv: {
-      heading: "Boas práticas de compatibilidade ATS e escrita natural.",
+      heading: "Currículo em coluna única, natural e baseado na sua história real.",
       paragraph:
-        "Coluna única linear, datas MM/AAAA, filtro LGPD que remove CPF/RG de currículos antigos e zero porcentagens inventadas — pronto para revisão humana antes de enviar.",
+        "Layout limpo compatível com portais como Gupy e Workday, datas MM/AAAA e filtro que remove CPF e RG de currículos antigos antes da sua revisão final.",
       bullets: [
-        "Nunca inventa experiências, faculdades, métricas ou ferramentas que você não tem",
-        "Transforma áudios simples sobre sua rotina em pontos claros e objetivos",
-        "Entrega PDF selecionável + Word (.docx) com dica prática para portais como Gupy",
+        "Sem inventar experiências, cursos, números ou ferramentas que você não tem",
+        "Transforma áudios simples sobre sua rotina em descrições claras e objetivas",
+        "Entrega PDF selecionável e Word (.docx) prontos para enviar",
       ],
     },
   };

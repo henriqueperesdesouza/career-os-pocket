@@ -577,6 +577,50 @@ img {
   color: var(--ink);
 }
 
+/* --- Pain Points Section (Emotional Contrast before Demo) --- */
+.pain-section {
+  padding: 56px 0 72px;
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.pain-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.pain-card {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pain-num {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.pain-card h3 {
+  font-size: 1.12rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.pain-card p {
+  font-size: 0.93rem;
+  color: var(--ink-soft);
+  line-height: 1.55;
+}
+
 /* --- Portals Ticker --- */
 .formula-section {
   padding: 56px 0 48px;
@@ -2076,7 +2120,8 @@ img {
     grid-template-columns: 1fr 1fr;
   }
   .bento-grid,
-  .steps-grid {
+  .steps-grid,
+  .pain-grid {
     grid-template-columns: 1fr;
   }
   .bento-span-2 {
@@ -2117,6 +2162,7 @@ img {
   .compare-grid > *,
   .bento-grid > *,
   .steps-grid > *,
+  .pain-grid > *,
   .roadmap-grid > *,
   .editorial-photo-banner > *,
   .troubleshoot-grid > * {

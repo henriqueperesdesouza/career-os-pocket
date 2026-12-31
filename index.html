@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
-  <title>Career-OS Pocket (Beta) — Organize sua Busca por Emprego no Celular</title>
-  <meta name="description" content="Projeto gratuito e independente que configura o Muse (IA gratuita da Meta) e o WhatsApp para encontrar vagas abertas, adaptar currículos compatíveis com ATS e organizar suas candidaturas direto pelo celular.">
-  <meta property="og:title" content="Career-OS Pocket (Beta) — Sua Busca por Emprego Merece Mais Organização">
-  <meta property="og:description" content="Configure grátis no seu próprio Muse + WhatsApp um assistente pessoal de vagas, painel visual e currículos compatíveis com ATS direto no celular.">
+  <title>Career-OS Pocket (Beta) — Vagas e Currículos pelo WhatsApp no Celular</title>
+  <meta name="description" content="Receba vagas abertas todo dia no WhatsApp, monte currículos em PDF e Word e acompanhe cada candidatura pelo celular. Projeto gratuito para configurar o Muse (IA da Meta).">
+  <meta property="og:title" content="Career-OS Pocket (Beta) — Procurar emprego no celular não precisa ser um caos">
+  <meta property="og:description" content="Receba vagas abertas no WhatsApp, gere currículos em PDF e Word e acompanhe suas candidaturas direto pelo celular. Grátis e sem cadastro.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://henriqueperesdesouza.github.io/career-os-pocket/">
   <meta property="og:image" content="https://henriqueperesdesouza.github.io/career-os-pocket/assets/og-cover.png">
@@ -21,92 +21,75 @@
 </head>
 <body>
 
-  <!-- Beta Phase Ribbon -->
-  <div class="beta-ribbon" role="note">
-    <strong>Versão Beta · v2.4</strong>
-    Em uso real há semanas, agora aberto para testes e feedbacks antes da versão final.
-  </div>
-
-  <!-- Sticky Header -->
+  <!-- Clean Sticky Header -->
   <header class="site-header">
     <div class="container nav-inner">
       <a href="#" class="brand" aria-label="Career-OS Pocket início">
         <img src="./assets/logo.svg" alt="Logo Career-OS Pocket">
         <span>Career-OS</span>
         <span class="brand-tag">POCKET</span>
-        <span class="beta-stamp">BETA</span>
+        <span class="beta-stamp">BETA v2.4</span>
       </a>
 
       <nav class="nav-links" aria-label="Navegação principal">
-        <a href="#por-dentro">Veja por dentro</a>
-        <a href="#recursos">O que faz</a>
-        <a href="#instalar">Como instalar</a>
-        <a href="#sobre">Sobre</a>
+        <a href="#na-pratica">Na prática</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#recursos">Recursos</a>
         <a href="#duvidas">Dúvidas</a>
       </nav>
 
       <div class="nav-actions">
-        <span class="free-pill">100% Grátis</span>
-        <button type="button" class="btn btn-primary btn-sm" data-action="download">Baixar Grátis</button>
+        <button type="button" class="btn btn-primary btn-sm" data-action="download">Baixar grátis</button>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- 1. Hero -->
+    <!-- 1. Hero: Direto na dor e no resultado (5 segundos) -->
     <section class="hero">
       <div class="container hero-grid">
         <div>
           <div class="eyebrow">
             <span class="eyebrow-dot"></span>
-            Configuração Gratuita para o Muse (IA da Meta) + WhatsApp
+            Grátis · Direto no celular
           </div>
 
           <h1>
-            <span class="thin">Sua busca por emprego</span><br>
-            merece mais <span class="serif-accent">organização.</span>
+            <span class="thin">Procurar emprego no celular</span><br>
+            não precisa ser um <span class="serif-accent">caos.</span>
           </h1>
 
           <p class="hero-lead">
-            Um assistente pessoal com inteligência artificial que ajuda você a encontrar vagas abertas, montar currículos compatíveis com sistemas ATS e acompanhar cada candidatura — <strong>gratuito, direto no celular</strong>. Não é uma IA nova: é um <strong>Arquivo de Configuração</strong> pronto para ensinar o seu próprio <strong>Muse</strong> (a nova IA grátis da Meta, dona do WhatsApp, Instagram e Facebook).
+            Receba vagas abertas todo dia no WhatsApp, monte currículos prontos em PDF e Word e acompanhe cada candidatura em um só lugar.
           </p>
 
           <div class="hero-ctas">
             <button type="button" class="btn btn-primary" data-action="download">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              Baixar Configuração Grátis (Beta)
+              Baixar grátis agora
             </button>
-            <a href="#instalar" class="btn btn-secondary">
-              Ver passo a passo de 3 min
+            <a href="#na-pratica" class="btn btn-secondary">
+              Ver funcionando
             </a>
           </div>
 
           <ul class="trust-list">
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              Sem cadastro e sem assinatura paga
+              100% gratuito
             </li>
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              Organizado na sua própria conta Muse
+              Sem cadastro
             </li>
             <li>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              Aceita áudio ou foto de currículo antigo
+              Em uso real (Beta)
             </li>
           </ul>
         </div>
 
         <div class="hero-visual">
-          <div class="float-card float-card-top" aria-hidden="true">
-            <div class="fc-header">
-              <span class="fc-id">#12 · EXEMPLO</span>
-              <span class="fc-score">92 / 100</span>
-            </div>
-            <div class="fc-title">Assistente Administrativo</div>
-            <div class="fc-meta">Híbrido · Inscrição aberta confirmada</div>
-          </div>
-
           <div class="photo-stage" id="hero-carousel" aria-roledescription="carousel" aria-label="Pessoas usando o celular na rotina">
             <div class="hero-slide active" data-caption="Em casa · Só com o celular">
               <img src="./assets/hero-woman.jpg" alt="Mulher brasileira em casa olhando o celular na mesa do café da manhã">
@@ -114,7 +97,7 @@
             <div class="hero-slide" data-caption="No ônibus · Direto no WhatsApp">
               <img src="./assets/hero-bus.jpg" alt="Trabalhador brasileiro no ônibus lotado usando o celular pela manhã">
             </div>
-            <div class="hero-slide" data-caption="Sem PC · PDF + Word ATS">
+            <div class="hero-slide" data-caption="Sem computador · PDF e Word">
               <img src="./assets/hero-photo.jpg" alt="Jovem brasileiro em casa segurando o celular junto à janela">
             </div>
           </div>
@@ -129,83 +112,71 @@
             </div>
             <button type="button" class="hero-nav-btn" id="hero-next" aria-label="Próxima foto">›</button>
           </div>
-
-          <div class="float-card float-card-bottom" aria-hidden="true">
-            <div class="fc-title">Currículo pronto em PDF e Word</div>
-            <div class="fc-meta">Coluna única · Escrita natural e honesta</div>
-            <div class="fc-files">
-              <span class="file-chip">Curriculo.pdf</span>
-              <span class="file-chip">Curriculo.docx</span>
-            </div>
-          </div>
         </div>
       </div>
     </section>
 
-    <!-- Portals Ticker -->
-    <div class="ticker-band" aria-label="Portais de vagas suportados na busca">
-      <div class="ticker-label">Fluxo configurado para pesquisar nos principais portais públicos do Brasil</div>
-      <div class="ticker-track">
-        <span class="portal-pill"><span class="portal-dot"></span>Gupy</span>
-        <span class="portal-pill"><span class="portal-dot"></span>LinkedIn Público</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Indeed Brasil</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Vagas.com</span>
-        <span class="portal-pill"><span class="portal-dot"></span>InfoJobs</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Sólides Vagas</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Catho</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Glassdoor BR</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Workday</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Greenhouse</span>
-        <span class="portal-pill"><span class="portal-dot"></span>SAP SuccessFactors</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Trabalhe Conosco</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Gupy</span>
-        <span class="portal-pill"><span class="portal-dot"></span>LinkedIn Público</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Indeed Brasil</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Vagas.com</span>
-        <span class="portal-pill"><span class="portal-dot"></span>InfoJobs</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Sólides Vagas</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Catho</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Glassdoor BR</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Workday</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Greenhouse</span>
-        <span class="portal-pill"><span class="portal-dot"></span>SAP SuccessFactors</span>
-        <span class="portal-pill"><span class="portal-dot"></span>Trabalhe Conosco</span>
-      </div>
-    </div>
+    <!-- 2. A Dor Real (Rápido e emocional antes de mostrar a solução) -->
+    <section class="pain-section">
+      <div class="container">
+        <div class="section-header centered" style="margin-bottom: 36px;">
+          <div class="section-kicker">Quem busca emprego pelo celular conhece bem</div>
+          <h2 class="section-title">Você perde horas procurando e ainda sente que está desorganizado.</h2>
+        </div>
 
-    <!-- 2. Interactive Demo -->
-    <section id="por-dentro" class="showcase-dark">
+        <div class="pain-grid">
+          <article class="pain-card reveal">
+            <span class="pain-num">01</span>
+            <h3>Abrir 10 sites todo dia</h3>
+            <p>Você gasta tempo em Gupy, LinkedIn e Indeed para descobrir, no final, que a vaga já encerrou ou foge do seu perfil.</p>
+          </article>
+          <article class="pain-card reveal">
+            <span class="pain-num">02</span>
+            <h3>Editar currículo na tela pequena</h3>
+            <p>Adaptar seu currículo para cada empresa pelo celular é cansativo, bagunça o layout e gera dúvida na hora de enviar.</p>
+          </article>
+          <article class="pain-card reveal">
+            <span class="pain-num">03</span>
+            <h3>Perder o fio das candidaturas</h3>
+            <p>Depois de poucos dias, você já não lembra para onde aplicou, qual versão do currículo mandou nem o que ainda precisa responder.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Veja na Prática (Mostrar antes de explicar a parte técnica) -->
+    <section id="na-pratica" class="showcase-dark">
       <div class="container">
         <div class="section-header centered">
-          <div class="section-kicker">Veja na Prática</div>
-          <h2 class="section-title">Simples como conversar no WhatsApp. <span class="thin">Organizado como um painel de gestão.</span></h2>
-          <p class="section-desc">Toque nas três telas abaixo para ver a experiência de uso no celular.</p>
+          <div class="section-kicker">Veja na prática</div>
+          <h2 class="section-title">Simples como conversar no WhatsApp. <span class="thin">Organizado como um painel.</span></h2>
+          <p class="section-desc">Toque nas três abas abaixo para ver como fica no seu celular.</p>
         </div>
 
         <div class="sim-tabs-wrap">
           <div class="sim-tabs" role="tablist" aria-label="Demonstração ilustrativa">
-            <button class="sim-tab active" role="tab" aria-selected="true" data-sim="wa">1. Conversa no WhatsApp</button>
-            <button class="sim-tab" role="tab" aria-selected="false" data-sim="panel">2. Painel na Biblioteca</button>
-            <button class="sim-tab" role="tab" aria-selected="false" data-sim="cv">3. Currículo Compatível ATS</button>
+            <button class="sim-tab active" role="tab" aria-selected="true" data-sim="wa">1. WhatsApp</button>
+            <button class="sim-tab" role="tab" aria-selected="false" data-sim="panel">2. Painel de Vagas</button>
+            <button class="sim-tab" role="tab" aria-selected="false" data-sim="cv">3. Currículo Pronto</button>
           </div>
         </div>
 
         <div class="sim-stage">
           <div class="sim-copy" id="sim-copy-box">
-            <h3 id="sim-heading">Uma mensagem limpa por dia útil, no horário que você escolher.</h3>
-            <p id="sim-paragraph">Nos dias úteis, o assistente busca até 5 vagas com inscrição confirmada como aberta (e se não houver nenhuma boa no dia, avisa com honestidade). Gostou da #12? Basta responder "CV 12" para gerar o PDF e o Word.</p>
+            <h3 id="sim-heading">Uma mensagem limpa por dia, no horário que você escolher.</h3>
+            <p id="sim-paragraph">Nos dias úteis, o assistente pesquisa vagas abertas no seu perfil e envia cada uma com um número fixo. Gostou da #12? Responda "CV 12" para receber o PDF e o Word.</p>
             <ul class="sim-points" id="sim-bullets">
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Cada vaga recebe um número fixo (<strong>#12</strong>) para comandos rápidos como <strong>CV 12</strong> ou <strong>Apliquei 12</strong></span>
+                <span>Comandos curtos como <strong>CV 12</strong>, <strong>Salvar 13</strong> e <strong>Apliquei 12</strong></span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Ensine regras novas a qualquer momento com <strong>"Preferência: ..."</strong></span>
+                <span>Se não houver vaga boa no dia, ele avisa em vez de inventar</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Precisa do documento depois? Mande <strong>"Reenviar CV 12"</strong></span>
+                <span>Precisa do arquivo depois? Mande <strong>Reenviar CV 12</strong></span>
               </li>
             </ul>
           </div>
@@ -232,14 +203,14 @@
                     Bom dia! Encontrei <strong>3 vagas abertas</strong> hoje:<br><br>
                     <strong>#12 — Assistente Administrativo</strong><br>
                     Empresa Exemplo · Híbrido (SP) · <strong>88/100</strong><br>
-                    <em>Por que combina:</em> rotina de planilhas e conferência de notas.<br>
+                    <em>Por que combina:</em> rotina de planilhas e notas fiscais.<br>
                     <em>Atenção:</em> pede Excel intermediário.
                   </div>
                   <div class="wa-bubble user">
                     Gostei dessa! CV 12
                   </div>
                   <div class="wa-bubble">
-                    Prontinho! Formatei seu currículo em coluna única compatível com ATS, sem inventar informações:
+                    Prontinho! Formatei seu currículo em coluna única para portais de seleção, usando só suas experiências reais:
                     <div class="wa-file">
                       <span>Curriculo_Carlos_Silva.pdf</span>
                       <span>1 pág · ATS</span>
@@ -329,185 +300,70 @@
       </div>
     </section>
 
-    <!-- 3. Why Structured Panel vs Chat Only -->
-    <section id="painel-vs-chat" class="section" style="padding-bottom: 32px;">
+    <!-- Portals Ticker (Prova discreta de cobertura logo após a demo) -->
+    <div class="ticker-band" aria-label="Portais de vagas pesquisados">
+      <div class="ticker-label">Configurado para pesquisar nos principais portais públicos do Brasil</div>
+      <div class="ticker-track">
+        <span class="portal-pill"><span class="portal-dot"></span>Gupy</span>
+        <span class="portal-pill"><span class="portal-dot"></span>LinkedIn Público</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Indeed Brasil</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Vagas.com</span>
+        <span class="portal-pill"><span class="portal-dot"></span>InfoJobs</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Sólides Vagas</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Catho</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Glassdoor BR</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Workday</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Greenhouse</span>
+        <span class="portal-pill"><span class="portal-dot"></span>SAP SuccessFactors</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Trabalhe Conosco</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Gupy</span>
+        <span class="portal-pill"><span class="portal-dot"></span>LinkedIn Público</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Indeed Brasil</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Vagas.com</span>
+        <span class="portal-pill"><span class="portal-dot"></span>InfoJobs</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Sólides Vagas</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Catho</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Glassdoor BR</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Workday</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Greenhouse</span>
+        <span class="portal-pill"><span class="portal-dot"></span>SAP SuccessFactors</span>
+        <span class="portal-pill"><span class="portal-dot"></span>Trabalhe Conosco</span>
+      </div>
+    </div>
+
+    <!-- 4. Como funciona de graça + Instalação em 3 passos (Agora entra o Muse + Arquivo) -->
+    <section id="como-funciona" class="section install-section">
       <div class="container">
         <div class="section-header centered">
-          <div class="section-kicker">Por que não usar só um chat comum?</div>
-          <h2 class="section-title">Um chat solto de IA esquece. <span class="thin">Um fluxo estruturado mantém tudo organizado.</span></h2>
-          <p class="section-desc">O Career-OS Pocket orienta o Muse a criar um painel de gestão e uma estrutura persistente de dados (arquivos e SQLite) usando os recursos disponíveis no ambiente da plataforma.</p>
+          <div class="section-kicker">Como funciona de graça</div>
+          <h2 class="section-title">Montado na sua conta do Muse em 3 minutos.</h2>
+          <p class="section-desc">O Career-OS Pocket é um <strong>Arquivo de Configuração</strong> pronto que ensina o <strong>Muse</strong> (o aplicativo gratuito de IA da Meta, mesma dona do WhatsApp, Instagram e Facebook) a criar o sistema completo dentro da sua própria conta.</p>
         </div>
 
-        <div class="compare-grid">
-          <article class="compare-card chat-only reveal">
-            <span class="compare-badge">Conversando num chat comum</span>
-            <h3>Depois de poucos dias a conversa vira bagunça</h3>
-            <ul class="compare-list">
-              <li>
-                <span class="compare-mark">✕</span>
-                <span><strong>Memória curta:</strong> conforme o chat cresce, a IA esquece suas preferências e repete vagas que você já descartou.</span>
-              </li>
-              <li>
-                <span class="compare-mark">✕</span>
-                <span><strong>Mais risco de confusão:</strong> sem um arquivo estruturado de perfil, a IA mistura vagas ou inventa detalhes.</span>
-              </li>
-              <li>
-                <span class="compare-mark">✕</span>
-                <span><strong>Arquivos perdidos:</strong> você precisa rolar dezenas de mensagens para lembrar qual currículo mandou para qual empresa.</span>
-              </li>
-            </ul>
-          </article>
-
-          <article class="compare-card structured reveal">
-            <span class="compare-badge">Com o Career-OS Pocket no Muse</span>
-            <h3>Histórico, rastreabilidade e política clara contra falhas</h3>
-            <ul class="compare-list">
-              <li>
-                <span class="compare-mark">✓</span>
-                <span><strong>Protocolo Disco-Primeiro:</strong> orienta o assistente a reler seus arquivos de perfil, preferências e aprendizados gravados antes de agir.</span>
-              </li>
-              <li>
-                <span class="compare-mark">✓</span>
-                <span><strong>Funil visual e métricas:</strong> acompanhe vagas por etapa (<em>Novas, Salvas, Aprovadas, CV Pronto, Aplicadas, Entrevista e Expiradas</em>) na cor que você escolher.</span>
-              </li>
-              <li>
-                <span class="compare-mark">✓</span>
-                <span><strong>Transparência em erros (<code>Diagnóstico do sistema</code>):</strong> se uma fonte falhar, o agendamento não ativar ou a cota acabar, ele avisa em vez de fingir sucesso.</span>
-              </li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. What It Does (with honest status badges) -->
-    <section id="recursos" class="section">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-kicker">Funcionalidades da Versão Beta</div>
-          <h2 class="section-title">O que ele faz no dia a dia — <span class="thin">com transparência do que já foi testado.</span></h2>
-          <p class="section-desc">Funciona para qualquer área (administrativo, atendimento, logística, vendas, varejo, operacional, finanças ou tecnologia), inclusive primeiro emprego e trabalho autônomo.</p>
-        </div>
-
-        <div class="editorial-photo-banner reveal">
-          <div class="editorial-photo-frame">
-            <img src="./assets/hands-pov.jpg" loading="lazy" alt="Mãos segurando um celular sobre mesa de madeira sob luz da manhã">
-            <span class="editorial-photo-tag">Feito para usar direto no celular</span>
-          </div>
-          <div class="editorial-photo-copy">
-            <div class="section-kicker" style="margin-bottom:8px">Do café da manhã ao intervalo do trabalho</div>
-            <h3>Responda por texto, áudio ou foto do currículo antigo.</h3>
-            <p>Não precisa brigar com editores complicados na tela pequena. Você manda um áudio contando onde trabalhou, o assistente organiza seu perfil real, aplica filtro LGPD para não expor CPF ou RG no currículo novo e entrega os arquivos prontos.</p>
-            <div class="bento-illus">
-              <span class="fc-id">COMPATÍVEL COM CELULAR</span>
-              <span>Áudio, foto ou PDF aceitos</span>
-              <span style="color:var(--accent)">→ Menos atrito na rotina</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="bento-grid">
-          <article class="bento-card bento-span-2 reveal">
-            <div>
-              <div class="bento-head">
-                <div class="bento-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
-                </div>
-                <span class="status-pill tested">Testado no uso real</span>
-              </div>
-              <h3 style="margin-top:16px">Aprende com seus feedbacks e guarda suas regras</h3>
-              <p>Aprovou uma vaga, descartou explicando o motivo (<em>"Descartar 4 porque é escala 6x1"</em>) ou mandou <strong>Preferência: só vagas 5x2</strong>? O sistema grava o critério no seu arquivo de preferências e lê de volta para confirmar. Mande <strong>Minhas preferências</strong> a qualquer hora para conferir.</p>
-            </div>
-          </article>
-
-          <article class="bento-card reveal">
-            <div>
-              <div class="bento-head">
-                <div class="bento-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
-                </div>
-                <span class="status-pill tested">Testado no uso real</span>
-              </div>
-              <h3 style="margin-top:16px">Formatação compatível com ATS</h3>
-              <p>Gera <strong>PDF selecionável e Word (.docx)</strong> em coluna única, datas <code>MM/AAAA</code> e escrita natural baseada na sua trajetória real — seguindo boas práticas para leitura por sistemas como Gupy e Workday (sem prometer aprovação automática).</p>
-            </div>
-          </article>
-
-          <article class="bento-card reveal">
-            <div>
-              <div class="bento-head">
-                <div class="bento-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><polyline points="8.5 11 10.5 13 14 9.5"/></svg>
-                </div>
-                <span class="status-pill available">Disponível no fluxo</span>
-              </div>
-              <h3 style="margin-top:16px">Vagas abertas + Alerta Anti-Golpe</h3>
-              <p>Orienta checar se o botão de inscrição está ativo na página oficial, respeita seu mínimo salarial (sem descartar vagas sem salário publicado) e alerta contra anúncios suspeitos que cobrem PIX ou taxas.</p>
-            </div>
-          </article>
-
-          <article class="bento-card reveal">
-            <div>
-              <div class="bento-head">
-                <div class="bento-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-                </div>
-                <span class="status-pill available">Disponível no fluxo</span>
-              </div>
-              <h3 style="margin-top:16px">Dossiê de entrevista e Diagnóstico</h3>
-              <p>Mande <strong>Entrevista 12</strong> para montar roteiro sobre a empresa e perguntas prováveis, ou <strong>Diagnóstico do sistema</strong> para checar se arquivos, painel e agendamento estão ativos.</p>
-            </div>
-          </article>
-
-          <article class="bento-card reveal">
-            <div>
-              <div class="bento-head">
-                <div class="bento-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-                </div>
-                <span class="status-pill experimental">Em validação Beta</span>
-              </div>
-              <h3 style="margin-top:16px">Agendamento + Exportação Portátil</h3>
-              <p>Busca 1x/dia útil no horário escolhido (sujeito à cota do plano grátis do Muse) e comando <strong>Exportar meus dados</strong> para baixar backup portátil do seu histórico.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. How It Works & Install -->
-    <section id="instalar" class="section install-section">
-      <div class="container">
-        <div class="section-header centered">
-          <div class="section-kicker">Comece agora · Sem cadastro</div>
-          <h2 class="section-title">Como montar no seu Muse em 3 passos</h2>
-          <p class="section-desc">O Career-OS Pocket não é uma IA nova — é um arquivo de configuração que ensina o seu aplicativo <strong>Muse (da Meta, dona do WhatsApp, Instagram e Facebook)</strong> a criar o sistema dentro da sua própria conta.</p>
-        </div>
-
-        <div class="steps-grid">
+        <div id="instalar" class="steps-grid">
           <div class="step-card reveal">
             <span class="step-num">Passo 1 de 3</span>
-            <h3>Baixe o app do Muse no celular</h3>
-            <p>Instale gratuitamente o aplicativo oficial do <strong>Muse (Meta)</strong> no Android ou iPhone e entre com sua conta gratuita.</p>
+            <h3>Baixe o app Muse no celular</h3>
+            <p>Instale gratuitamente o aplicativo oficial do <strong>Muse (Meta)</strong> no Android ou iPhone e entre com sua conta.</p>
           </div>
 
           <div class="step-card reveal">
             <span class="step-num">Passo 2 de 3</span>
-            <h3>Baixe nossa Configuração (Beta)</h3>
-            <p>Toque no botão verde abaixo para salvar o <strong>Arquivo de Configuração v2.4</strong> no celular (ou copie o conteúdo, se preferir).</p>
+            <h3>Baixe nossa Configuração</h3>
+            <p>Toque no botão abaixo para salvar o <strong>Arquivo de Configuração v2.4</strong> no celular (ou copie o conteúdo, se preferir).</p>
           </div>
 
           <div class="step-card reveal">
             <span class="step-num">Passo 3 de 3</span>
-            <h3>Anexe no "+" do Muse e responda</h3>
-            <p>Na conversa do Muse, toque em <strong>+ (anexar)</strong> e envie o arquivo baixado. Ele vai te guiar em 3 etapas, perguntar a cor do painel, o horário da busca e oferecer a conexão com seu WhatsApp.</p>
+            <h3>Anexe no "+" do Muse</h3>
+            <p>Envie o arquivo na conversa do Muse. Ele conduz uma entrevista rápida, pergunta a cor do painel, o horário da busca e conecta seu WhatsApp.</p>
           </div>
         </div>
 
         <div class="install-box reveal">
           <div>
-            <h3>Configuração Career-OS Pocket v2.4.0-beta</h3>
-            <p>Download livre e gratuito, sem precisar preencher formulário. Leva 3 minutos para configurar no celular.</p>
+            <h3>Career-OS Pocket · Versão Beta v2.4</h3>
+            <p>Download livre em 1 clique, sem precisar cadastrar nome, telefone ou e-mail.</p>
           </div>
           <div class="install-actions">
             <button type="button" class="btn btn-primary" data-action="download">
@@ -522,107 +378,206 @@
         </div>
 
         <p class="install-disclaimer">
-          <strong>Aviso importante:</strong> projeto independente e gratuito, sem vínculo oficial com a Meta Platforms. O tratamento de dados segue as permissões e políticas da plataforma utilizada (Muse/WhatsApp). Respostas de IA podem conter erros — revise sempre vagas, links e currículos antes de se candidatar.
+          <strong>Aviso importante:</strong> projeto independente e gratuito, sem vínculo oficial com a Meta Platforms. Seus dados ficam organizados na sua própria conta Muse, sujeitos às políticas da plataforma. Respostas de IA podem conter erros; revise sempre vagas e currículos antes de enviar.
         </p>
-
-        <!-- Library Shortcut Guide -->
-        <div class="library-tip reveal">
-          <div class="library-tip-header">
-            <h4>Onde fica meu Painel de Vagas dentro do Muse (e como criar atalho)?</h4>
-            <span class="fc-id">ACESSO RÁPIDO</span>
-          </div>
-          <div class="lib-item">
-            <strong>1. Menu "Biblioteca" do Muse</strong>
-            <p>Dentro do app do Muse, abra a aba ou menu lateral <strong>Biblioteca</strong>. Seu Painel de Vagas fica salvo lá dentro da sua própria conta.</p>
-          </div>
-          <div class="lib-item">
-            <strong>2. Comando no WhatsApp</strong>
-            <p>Envie <code>Abrir painel</code> na conversa sempre que quiser receber o cartão de acesso direto sem precisar procurar.</p>
-          </div>
-          <div class="lib-item">
-            <strong>3. Atalho na tela inicial</strong>
-            <p>Se acessar pelo navegador do celular (Chrome/Safari), toque no menu do navegador e em <strong>Adicionar à tela inicial</strong>.</p>
-          </div>
-        </div>
-
-        <!-- Troubleshooting for Beginners -->
-        <div class="troubleshoot-box reveal">
-          <h4>Alguma coisa não saiu como esperado? Veja como resolver em segundos:</h4>
-          <div class="troubleshoot-grid">
-            <div class="trouble-item">
-              <strong>O Muse não conseguiu ler o arquivo anexado</strong>
-              Toque em <em>Copiar Configuração</em> acima e cole direto na mensagem do Muse — funciona exatamente igual no Android e no iPhone.
-            </div>
-            <div class="trouble-item">
-              <strong>O painel não apareceu ou não sei se salvou</strong>
-              Envie <code>Diagnóstico do sistema</code> no chat. O assistente testa na hora arquivos, banco, painel e agendamento e te avisa o que precisa de ajuste.
-            </div>
-            <div class="trouble-item">
-              <strong>O WhatsApp ou o agendamento não ativou</strong>
-              Peça <em>"Conectar WhatsApp"</em> ou <em>"Ativar busca diária às 8h"</em> no chat principal do Muse e confirme o botão de autorização exibido pelo app.
-            </div>
-            <div class="trouble-item">
-              <strong>Atingiu o limite semanal do plano gratuito</strong>
-              A conta gratuita do Muse tem limite semanal. Envie <code>Pausar buscas</code> por alguns dias ou gere currículos apenas para as vagas que você realmente gostar.
-            </div>
-          </div>
-        </div>
       </div>
     </section>
 
-    <!-- Quick Commands -->
-    <section class="section">
+    <!-- 5. O que vem pronto (Aprofundamento gradual dos recursos + selos Beta honestos) -->
+    <section id="recursos" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker">Comandos no WhatsApp ou Chat</div>
-          <h2 class="section-title">Controle seu funil com mensagens curtas</h2>
-          <p class="section-desc">Toque em qualquer exemplo abaixo para copiar:</p>
+          <div class="section-kicker">O que o assistente faz por você</div>
+          <h2 class="section-title">Feito para qualquer área, <span class="thin">com transparência de versão Beta.</span></h2>
+          <p class="section-desc">Serve para administrativo, atendimento, logística, vendas, varejo, operacional, finanças ou tecnologia, incluindo primeiro emprego e trabalho autônomo.</p>
         </div>
 
-        <div class="cmd-grid">
-          <button type="button" class="cmd-card" data-copy="CV 12">
-            <span class="cmd-code">CV 12</span>
-            <span class="cmd-desc">Aprova a vaga #12 e gera o currículo em PDF + Word compatível com ATS.</span>
-          </button>
-          <button type="button" class="cmd-card" data-copy="Apliquei 12">
-            <span class="cmd-code">Apliquei 12</span>
-            <span class="cmd-desc">Registra que você já se candidatou à vaga #12 e mantém o funil atualizado.</span>
-          </button>
-          <button type="button" class="cmd-card" data-copy="Salvar 13">
-            <span class="cmd-code">Salvar 13</span>
-            <span class="cmd-desc">Guarda a vaga #13 para você avaliar com calma mais tarde.</span>
-          </button>
-          <button type="button" class="cmd-card" data-copy="Descartar 14 porque é escala 6x1">
-            <span class="cmd-code">Descartar 14 porque...</span>
-            <span class="cmd-desc">Descarta e grava o motivo para melhorar as próximas buscas.</span>
-          </button>
-          <button type="button" class="cmd-card" data-copy="Preferência: só quero vagas híbridas ou remotas em escala 5x2">
-            <span class="cmd-code">Preferência: ...</span>
-            <span class="cmd-desc">Grava uma regra permanente no disco e confirma a leitura de volta.</span>
-          </button>
-          <button type="button" class="cmd-card" data-copy="Diagnóstico do sistema">
-            <span class="cmd-code">Diagnóstico do sistema</span>
-            <span class="cmd-desc">Checa ao vivo arquivos, banco, painel, WhatsApp e agendamento.</span>
-          </button>
+        <div class="editorial-photo-banner reveal">
+          <div class="editorial-photo-frame">
+            <img src="./assets/hands-pov.jpg" loading="lazy" alt="Mãos segurando um celular sobre mesa de madeira sob luz da manhã">
+            <span class="editorial-photo-tag">Sem brigar com editor no celular</span>
+          </div>
+          <div class="editorial-photo-copy">
+            <div class="section-kicker" style="margin-bottom:8px">Comece do jeito mais fácil</div>
+            <h3>Mande um áudio ou a foto do seu currículo antigo.</h3>
+            <p>Você conta onde trabalhou em um áudio simples ou envia uma foto nítida do currículo atual. O assistente organiza sua trajetória real, remove dados sensíveis como CPF e RG (LGPD) e entrega o novo arquivo pronto para revisar.</p>
+            <div class="bento-illus">
+              <span class="fc-id">ACEITA ÁUDIO, FOTO OU PDF</span>
+              <span>Pronto em minutos no celular</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-span-2 reveal">
+            <div>
+              <div class="bento-head">
+                <div class="bento-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+                </div>
+                <span class="status-pill tested">Testado no uso real</span>
+              </div>
+              <h3 style="margin-top:16px">Aprende suas regras para acertar mais a cada semana</h3>
+              <p>Descartou uma vaga dizendo o motivo (<em>"Descartar 4 porque é escala 6x1"</em>)? Ele grava a regra no seu perfil, confirma a leitura de volta e passa a filtrar melhor as próximas buscas.</p>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div>
+              <div class="bento-head">
+                <div class="bento-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+                </div>
+                <span class="status-pill tested">Testado no uso real</span>
+              </div>
+              <h3 style="margin-top:16px">Currículo compatível com sistemas ATS</h3>
+              <p>Entrega PDF selecionável e Word (.docx) em coluna única, datas <code>MM/AAAA</code> e texto natural para facilitar a leitura em portais como Gupy e Workday (sem prometer aprovação automática).</p>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div>
+              <div class="bento-head">
+                <div class="bento-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><polyline points="8.5 11 10.5 13 14 9.5"/></svg>
+                </div>
+                <span class="status-pill available">Disponível no fluxo</span>
+              </div>
+              <h3 style="margin-top:16px">Filtro de salário e alerta antigolpe</h3>
+              <p>Respeita seu salário mínimo (mantendo vagas que não divulgam valor), checa se a inscrição está aberta e descarta anúncios suspeitos que cobram PIX ou taxas.</p>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div>
+              <div class="bento-head">
+                <div class="bento-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </div>
+                <span class="status-pill available">Disponível no fluxo</span>
+              </div>
+              <h3 style="margin-top:16px">Roteiro de entrevista e diagnóstico</h3>
+              <p>Mande <strong>Entrevista 12</strong> para preparar respostas sobre a empresa, ou <strong>Diagnóstico do sistema</strong> para verificar se arquivos, painel e agendamento estão ativos.</p>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div>
+              <div class="bento-head">
+                <div class="bento-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                </div>
+                <span class="status-pill experimental">Em validação Beta</span>
+              </div>
+              <h3 style="margin-top:16px">Busca agendada e exportação</h3>
+              <p>Rotina 1x por dia útil no horário escolhido (sujeita à cota semanal do plano grátis do Muse) e comando <strong>Exportar meus dados</strong> para guardar seu histórico.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 6. About the Project (Human Story) & 7. FAQ & 8. Future -->
-    <section id="sobre" class="section" style="padding-top: 12px;">
+    <!-- 6. Profundidade: Por que Painel + Banco vence um Chat Solto + Comandos -->
+    <section id="detalhes" class="section" style="background: var(--surface); border-block: 1px solid var(--line);">
+      <div class="container">
+        <div class="section-header centered">
+          <div class="section-kicker">Por dentro da organização</div>
+          <h2 class="section-title">Por que um painel estruturado vence um chat solto de IA.</h2>
+          <p class="section-desc">A configuração orienta o Muse a gravar seu perfil e seu funil em arquivos locais e SQLite dentro da sua conta, mantendo histórico real.</p>
+        </div>
+
+        <div class="compare-grid">
+          <article class="compare-card chat-only reveal">
+            <span class="compare-badge">Chat comum de IA</span>
+            <h3>Em poucos dias a conversa vira bagunça</h3>
+            <ul class="compare-list">
+              <li>
+                <span class="compare-mark">✕</span>
+                <span><strong>Memória curta:</strong> a IA esquece suas preferências e volta a sugerir vagas fora do perfil.</span>
+              </li>
+              <li>
+                <span class="compare-mark">✕</span>
+                <span><strong>Mais risco de confusão:</strong> sem perfil estruturado, ela mistura vagas ou inventa detalhes.</span>
+              </li>
+              <li>
+                <span class="compare-mark">✕</span>
+                <span><strong>Arquivos perdidos:</strong> você precisa rolar dezenas de mensagens para achar cada currículo.</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="compare-card structured reveal">
+            <span class="compare-badge">Career-OS Pocket no Muse</span>
+            <h3>Histórico salvo e avisos honestos em caso de erro</h3>
+            <ul class="compare-list">
+              <li>
+                <span class="compare-mark">✓</span>
+                <span><strong>Protocolo Disco-Primeiro:</strong> relê seu perfil e preferências gravados antes de buscar vagas ou gerar currículo.</span>
+              </li>
+              <li>
+                <span class="compare-mark">✓</span>
+                <span><strong>Painel na Biblioteca do Muse:</strong> veja cada etapa do funil na cor que você escolher e abra rápido pelo comando <code>Abrir painel</code>.</span>
+              </li>
+              <li>
+                <span class="compare-mark">✓</span>
+                <span><strong>Política clara contra falhas:</strong> se um portal falhar, o agendamento não ativar ou a cota acabar, ele avisa em vez de fingir sucesso.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Quick Commands -->
+        <div style="margin-top: 52px;">
+          <div class="section-header" style="margin-bottom: 24px;">
+            <div class="section-kicker">Comandos rápidos no WhatsApp</div>
+            <h3 style="font-size: 1.55rem; font-weight: 800; letter-spacing: -0.025em;">Toque em qualquer comando para copiar</h3>
+          </div>
+
+          <div class="cmd-grid">
+            <button type="button" class="cmd-card" data-copy="CV 12">
+              <span class="cmd-code">CV 12</span>
+              <span class="cmd-desc">Aprova a vaga #12 e gera o currículo em PDF e Word.</span>
+            </button>
+            <button type="button" class="cmd-card" data-copy="Apliquei 12">
+              <span class="cmd-code">Apliquei 12</span>
+              <span class="cmd-desc">Marca a vaga #12 como aplicada no seu painel.</span>
+            </button>
+            <button type="button" class="cmd-card" data-copy="Salvar 13">
+              <span class="cmd-code">Salvar 13</span>
+              <span class="cmd-desc">Guarda a vaga #13 para avaliar com calma depois.</span>
+            </button>
+            <button type="button" class="cmd-card" data-copy="Descartar 14 porque é escala 6x1">
+              <span class="cmd-code">Descartar 14 porque...</span>
+              <span class="cmd-desc">Descarta e ensina o motivo para as próximas buscas.</span>
+            </button>
+            <button type="button" class="cmd-card" data-copy="Preferência: só vagas híbridas ou remotas em escala 5x2">
+              <span class="cmd-code">Preferência: ...</span>
+              <span class="cmd-desc">Salva uma regra permanente e confirma a gravação.</span>
+            </button>
+            <button type="button" class="cmd-card" data-copy="Diagnóstico do sistema">
+              <span class="cmd-code">Diagnóstico do sistema</span>
+              <span class="cmd-desc">Testa ao vivo arquivos, painel, WhatsApp e agendamento.</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Sobre o Projeto + FAQ + Ajuda Rápida + Visão de Futuro -->
+    <section id="sobre" class="section">
       <div class="container">
         <div class="mission-banner reveal">
           <div>
             <div class="section-kicker">Sobre o Projeto</div>
-            <h3>Tecnologia útil não deveria ser privilégio de quem sabe programar.</h3>
-            <p>O <strong>Career-OS Pocket</strong> nasceu de uma dor real na busca por emprego: muita gente hoje já tem acesso a aplicativos gratuitos de inteligência artificial no celular, mas não sabe como estruturar regras, fluxos de trabalho e painéis para transformar isso em resultado prático.</p>
-            <p style="margin-top:12px">Depois de estruturar, testar e usar esse fluxo no dia a dia no meu próprio celular, decidi disponibilizar a configuração gratuitamente em versão Beta para ajudar quem está procurando trabalho — especialmente quem só tem um celular na mão.</p>
+            <h3>Tecnologia útil deve chegar a quem só tem o celular na mão.</h3>
+            <p>O <strong>Career-OS Pocket</strong> nasceu de um problema prático: muita gente tem acesso a aplicativos gratuitos de IA no celular, mas sem saber estruturar regras e fluxos acaba desistindo ou recebendo respostas genéricas.</p>
+            <p style="margin-top:12px">Depois de construir e usar esse fluxo no dia a dia, abri a configuração gratuitamente em versão Beta para ajudar quem está em busca de recolocação.</p>
             <div style="margin-top:22px;display:flex;flex-wrap:wrap;gap:12px">
               <a id="wa-share-btn" href="https://wa.me/?text=Olha%20esse%20projeto%20gratuito%20em%20Beta%20pra%20ajudar%20quem%20est%C3%A1%20procurando%20emprego%20pelo%20celular%20(configura%20o%20Muse%20da%20Meta%20%2B%20WhatsApp%20com%20painel%20de%20vagas%20e%20curr%C3%ADculo%20ATS):%20https%3A%2F%2Fhenriqueperesdesouza.github.io%2Fcareer-os-pocket%2F" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
-                Compartilhar no WhatsApp com quem precisa
+                Compartilhar no WhatsApp
               </a>
               <a href="https://github.com/henriqueperesdesouza/career-os-pocket" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                Ver documentação e estudo de caso no GitHub
+                Ver documentação no GitHub
               </a>
             </div>
           </div>
@@ -635,53 +590,64 @@
             <div class="mission-stats">
               <div class="stat-tile">
                 <div class="stat-num">R$ 0</div>
-                <div class="stat-lbl">Download livre e aberto</div>
+                <div class="stat-lbl">Download aberto e grátis</div>
               </div>
               <div class="stat-tile">
                 <div class="stat-num">v2.4</div>
-                <div class="stat-lbl">Beta em evolução contínua</div>
+                <div class="stat-lbl">Beta em evolução</div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- FAQ -->
+        <!-- FAQ & Troubleshooting (limpo em acordeão) -->
         <div id="duvidas" class="section-header centered">
-          <div class="section-kicker">Perguntas Frequentes</div>
+          <div class="section-kicker">Perguntas Frequentes e Ajuda</div>
           <h2 class="section-title">Tire suas dúvidas com transparência</h2>
         </div>
 
-        <div class="faq-list" style="margin-bottom:68px">
+        <div class="faq-list" style="margin-bottom:64px">
           <details class="faq-item" open>
             <summary>Onde ficam salvos meus dados e meu currículo?<span class="faq-plus">+</span></summary>
-            <div class="faq-answer">Seus dados profissionais são organizados no ambiente da sua própria conta do Muse (e no seu Google Drive, caso você decida conectar). O <strong>Career-OS Pocket não recebe nem armazena seus currículos ou histórico de candidaturas</strong>. O tratamento e a proteção dos dados seguem as condições, permissões e políticas da plataforma utilizada (Meta/Muse) e dos serviços que você conectar.</div>
+            <div class="faq-answer">Seus dados ficam organizados dentro da sua própria conta do Muse (e no seu Google Drive, caso você decida conectar). O <strong>Career-OS Pocket não recebe nem armazena seus currículos ou histórico de candidaturas</strong>. O tratamento de dados segue as permissões e políticas da plataforma utilizada (Meta/Muse) e dos serviços que você conectar.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Onde encontro meu Painel de Vagas depois de instalar?<span class="faq-plus">+</span></summary>
+            <div class="faq-answer">Abra a aba ou menu <strong>Biblioteca</strong> dentro do aplicativo Muse para ver seu painel salvo. Você também pode mandar <code>Abrir painel</code> no WhatsApp para receber o atalho direto, ou usar "Adicionar à tela inicial" se abrir pelo navegador do celular.</div>
           </details>
           <details class="faq-item">
             <summary>O currículo gerado garante aprovação na Gupy ou outros ATS?<span class="faq-plus">+</span></summary>
-            <div class="faq-answer">Nenhum currículo garante aprovação automática, pois cada empresa define seus próprios critérios de triagem. O que o sistema faz é aplicar boas práticas reconhecidas de compatibilidade com ATS (coluna única, datas <code>MM/AAAA</code>, cabeçalhos padrão, texto selecionável e palavras-chave verdadeiras da sua experiência) para evitar descartes por erro de leitura.</div>
+            <div class="faq-answer">Nenhum currículo garante aprovação automática, pois cada empresa define seus próprios critérios. O assistente aplica boas práticas reconhecidas de compatibilidade com ATS (coluna única, datas <code>MM/AAAA</code>, texto selecionável e experiências reais) para evitar descartes por erro técnico de leitura.</div>
+          </details>
+          <details class="faq-item">
+            <summary>E se o Muse não ler o arquivo, o painel não aparecer ou acabar a cota?<span class="faq-plus">+</span></summary>
+            <div class="faq-answer">
+              <strong>Arquivo não abriu:</strong> toque em <em>Copiar Configuração</em> na seção de download e cole direto na mensagem do Muse.<br><br>
+              <strong>Painel ou salvamento em dúvida:</strong> envie <code>Diagnóstico do sistema</code> na conversa para testar arquivos, banco, painel e agendamento na hora.<br><br>
+              <strong>Limite do plano grátis:</strong> a conta gratuita do Muse tem cota semanal. Envie <code>Pausar buscas</code> por alguns dias ou gere currículos apenas para as vagas que você realmente aprovar.
+            </div>
           </details>
           <details class="faq-item">
             <summary>Funciona para qualquer profissão, autônomo ou primeiro emprego?<span class="faq-plus">+</span></summary>
-            <div class="faq-answer">Sim. Serve para áreas administrativas, atendimento, logística, vendas, varejo, operacional, indústria, saúde, financeiro ou tecnologia — inclusive primeiro emprego ou trabalhos autônomos, sempre sem inventar números falsos e sem incluir CPF/RG no documento.</div>
-          </details>
-          <details class="faq-item">
-            <summary>Todos os recursos funcionam exatamente igual em qualquer conta?<span class="faq-plus">+</span></summary>
-            <div class="faq-answer">Como o sistema roda sobre os recursos disponibilizados pela plataforma Muse, alguns comportamentos (como agendamentos diários e volume de buscas) dependem dos limites do plano gratuito da sua conta. Por isso incluímos o comando <code>Diagnóstico do sistema</code> e uma política clara de avisos caso algo falhe.</div>
+            <div class="faq-answer">Sim. Funciona para áreas administrativas, atendimento, logística, vendas, varejo, operacional, indústria, saúde, financeiro ou tecnologia, inclusive primeiro emprego e trabalhos autônomos.</div>
           </details>
         </div>
 
-        <!-- Future Vision (Clean & Non-Intrusive) -->
+        <!-- CTA Final + Visão de Futuro discreta -->
         <div class="roadmap-grid" style="margin-bottom:12px">
           <article class="roadmap-card reveal">
             <span class="step-num">Hoje · Sempre Gratuito</span>
             <h3 style="font-size:1.3rem;font-weight:800;letter-spacing:-0.02em">Career-OS Pocket (no seu Muse)</h3>
-            <p style="color:var(--ink-soft)">Para organizar sua busca hoje sem gastar nada: encontrar vagas abertas, acompanhar seu funil em um painel próprio, gerar currículos limpos e exportar seus dados com <code>Exportar meus dados</code>.</p>
+            <p style="color:var(--ink-soft)">Organize sua busca hoje sem pagar nada: vagas abertas, painel próprio na Biblioteca, currículos em PDF e Word e backup com <code>Exportar meus dados</code>.</p>
+            <div style="margin-top:auto;padding-top:8px">
+              <button type="button" class="btn btn-primary btn-sm" data-action="download">Baixar Configuração Grátis</button>
+            </div>
           </article>
 
           <article class="roadmap-card pro reveal">
-            <span class="step-num" style="background:rgba(34,197,155,0.16);color:#22C59B">Visão de Futuro · Médio e Longo Prazo</span>
+            <span class="step-num" style="background:rgba(34,197,155,0.16);color:#22C59B">Visão de Futuro · Longo Prazo</span>
             <h3 style="font-size:1.3rem;font-weight:800;letter-spacing:-0.02em">Evolução para Mentoria & Plano de Carreira</h3>
-            <p>Para o futuro, estudamos criar uma edição dedicada focada em médio e longo prazo — importando seu histórico do Pocket para analisar gaps recorrentes, montar trilhas de estudo e orientar transições para cargos melhores. O Pocket no Muse continuará gratuito e independente.</p>
+            <p>Para o futuro, estudamos criar uma edição dedicada focada em médio e longo prazo, importando seu histórico do Pocket para analisar gaps recorrentes, montar trilhas de estudo e orientar transições de carreira. O Pocket no Muse continuará gratuito e independente.</p>
           </article>
         </div>
       </div>
@@ -700,8 +666,8 @@
 
   <!-- Mobile Sticky Bottom CTA -->
   <div class="mobile-sticky-cta">
-    <button type="button" class="btn btn-primary" data-action="download">Baixar Configuração</button>
-    <a href="#instalar" class="btn btn-secondary">Como instalar</a>
+    <button type="button" class="btn btn-primary" data-action="download">Baixar grátis</button>
+    <a href="#como-funciona" class="btn btn-secondary">Como funciona</a>
   </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite">Pronto!</div>
